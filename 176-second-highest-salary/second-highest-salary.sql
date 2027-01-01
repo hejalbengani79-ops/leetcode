@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+SELECT IFNULL((SELECT salary AS SecondHighestSalary FROM (SELECT salary FROM Employee GROUP BY salary) AS Employee ORDER BY salary DESC LIMIT 1 OFFSET 1),null) AS SecondHighestSalary;
